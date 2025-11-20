@@ -1,0 +1,5 @@
+{
+  "name": "GymTracker AI",
+  "description": "Aplicación para registrar entrenamientos de gimnasio, visualizar progreso histórico y obtener resúmenes semanales impulsados por IA.",
+  "requestFramePermissions": []
+}
